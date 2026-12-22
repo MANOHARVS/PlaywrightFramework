@@ -18,7 +18,7 @@ export default defineConfig({
     use: {
         baseURL: ENV.baseURL,
 
-        headless: true,
+        headless: false,
 
         screenshot: 'only-on-failure',
 
