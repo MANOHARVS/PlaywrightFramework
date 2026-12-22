@@ -10,10 +10,9 @@ export default defineConfig({
 
     retries: 1,
 
-    reporter: [
-        ['list'],
-        ['html', { open: 'never' }]
+    reporter: [['html'],['github']
     ],
+    timeout:30000,
 
     use: {
         baseURL: ENV.baseURL,
