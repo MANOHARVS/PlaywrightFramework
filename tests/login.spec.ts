@@ -14,7 +14,7 @@ test('Verify successful login', async ({ loginPage, page }) => {
     );
 
     // Validate successful login
-
+    await page.waitForTimeout(2000);
     await expect(page).toHaveURL(/inventory.html/);
     await page.waitForTimeout(2000);
 
